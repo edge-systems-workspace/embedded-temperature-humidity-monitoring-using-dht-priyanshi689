@@ -7,3 +7,8 @@ dht.begin();
 Serial.println("DHT11 initialized");
 float humidity = dht.readHumidity();
 float temperature = dht.readTemperature();
+if (isnan(humidity) || isnan(temperature)) {
+    Serial.println("Failed to read from DHT sensor!");
+    delay(2000);
+    return;
+}

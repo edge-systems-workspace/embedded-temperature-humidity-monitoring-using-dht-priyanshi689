@@ -5,3 +5,5 @@ DHT dht(DHTPIN, DHTTYPE);
 Serial.begin(9600);
 dht.begin();
 Serial.println("DHT11 initialized");
+float humidity = dht.readHumidity();
+float temperature = dht.readTemperature();

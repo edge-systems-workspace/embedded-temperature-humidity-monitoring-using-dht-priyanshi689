@@ -3,3 +3,5 @@
 #define DHTTYPE DHT11
 DHT dht(DHTPIN, DHTTYPE);
 Serial.begin(9600);
+dht.begin();
+Serial.println("DHT11 initialized");
